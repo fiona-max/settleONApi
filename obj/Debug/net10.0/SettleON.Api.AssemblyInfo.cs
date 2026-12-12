@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SettleON.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b286a36cb039f75d8c87d4fe1482e632796a7f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("SettleON.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SettleON.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
